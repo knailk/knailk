@@ -1,79 +1,65 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=E07B54&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Tien+Dung+%F0%9F%91%8B;Senior+Software+Engineer;Go+%7C+TypeScript+%7C+Cloud-native;Building+production+systems+%40+Saner.AI" alt="Typing SVG" />
-</div>
+<p align="center">
+  <img src="assets/hero.jpg" width="100%" alt="Distributed systems, clean architecture, and AI agents" />
+</p>
 
----
+# Hi, I'm Tien Dung 👋
 
-## 🧑‍💻 About Me
+**📍 Vietnam · ⚙️ Senior Backend & AI Systems Engineer · 🧠 Building [@Saner.AI](https://saner.ai)**
 
-- 🔭 Currently building **Saner.AI** — a production-grade Go + TypeScript platform
-- 💼 **Senior Software Engineer** focused on backend systems & distributed architecture
-- ⚡ Passionate about clean architecture, performance & developer experience
-- 🌏 Based in **Vietnam**
+I design boringly reliable Go backends and distributed foundations so AI agents and products can move fast on top of them.
 
----
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Terraform](https://img.shields.io/badge/-Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
+![AI Agents](https://img.shields.io/badge/-AI%20Agents-E07B54?style=flat-square&logo=anthropic&logoColor=white)
 
-## 🛠️ Tech Stack
+## What I build @ Saner.AI
 
-**Languages**
+[Saner.AI](https://saner.ai) is an AI workspace and personal knowledge assistant. I focus on the backend and AI infrastructure that keeps it fast, consistent, and dependable at scale:
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+- **Core Go Backend** — High-throughput HTTP APIs, asynchronous worker pipelines, and scheduled jobs structured around clean Ports & Adapters boundaries.
+- **AI & Retrieval Infrastructure** — Indexing pipelines, semantic search services, and reliable LLM / agent orchestration layers built for predictable latency and observability.
+- **Distributed Data & Integrations** — Transactional PostgreSQL workloads, Redis caching and distributed locking, idempotent background processing, and third-party sync / OAuth flows.
+- **Engineering Standards & DX** — Infrastructure as code, reproducible dev workflows, and agent-assisted engineering guardrails that let small teams ship fast without accumulating complexity.
 
-**Backend & Data**
+## Engineering snapshot
 
-![Gin](https://img.shields.io/badge/Gin-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+| Area | Stack & Craft |
+| --- | --- |
+| **Languages** | `Go` (primary) · `TypeScript` · `Python` · `SQL` |
+| **Backend & Async** | `Gin` · `pgx / sqlc` · `Wire` · `Asynq` · `Kafka` · `REST / gRPC` |
+| **Data & Caching** | `PostgreSQL` · `Redis` · `Supabase` · Event-driven pipelines |
+| **Infrastructure** | `Docker` · `Terraform` · `GitHub Actions` · `Linux` · `Datadog` |
+| **AI Systems** | `Agent orchestration` · `MCP` · `RAG / Indexing` · `Tool routing` |
 
-**Tools**
+![Profile views](https://komarev.com/ghpvc/?username=knailk&color=E07B54&style=flat-square&label=Profile+views)
 
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+## Currently exploring
 
----
+- **Agent-native software engineering** — Designing repository conventions, modular skills, and multi-agent loops that produce clean, reviewable Go code.
+- **Resilient async pipelines** — Idempotency, backpressure, transactional boundaries, and graceful degradation around flaky upstream APIs and LLM providers.
+- **Systems minimalism** — Fewer abstraction layers, flatter control flow, and boring foundations that stay readable a year later.
 
-## 📊 GitHub Stats
+## How I work
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=knailk&show_icons=true&bg_color=0D1117&title_color=E07B54&icon_color=E07B54&text_color=c9d1d9&border_color=30363d&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knailk&layout=compact&bg_color=0D1117&title_color=E07B54&text_color=c9d1d9&border_color=30363d&langs_count=8&hide=css,html" />
-</div>
+- **Common case first** — Ship the smallest clean path that solves the real problem before inventing speculative knobs.
+- **Clear boundaries** — Keep domain logic pure; isolate SQL, queues, HTTP clients, and AI SDKs behind thin ports.
+- **Quiet craft** — Strong phin coffee, tight diffs, fast verification loops, and services that don't wake anyone up at 3 AM.
 
----
+<p align="center">
+  <img src="assets/workspace.jpg" width="75%" alt="Three terminals, a phin coffee, and one empty chair" />
+</p>
 
-## 🔥 Streak
+## Connect
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=knailk&background=0D1117&border=30363d&ring=E07B54&fire=E07B54&currStreakLabel=E07B54&sideLabels=c9d1d9&dates=8b949e&currStreakNum=E07B54&sideNums=c9d1d9" />
-</div>
+Always glad to talk Go, distributed systems, or production AI engineering.
 
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=knailk&bg_color=0D1117&color=E07B54&line=E07B54&point=ffffff&area=true&hide_border=true" />
-</div>
-
----
-
-## 📌 Featured Projects
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [go-nuxtjs-e-commerce](https://github.com/knailk/go-nuxtjs-e-commerce) | Clone Shopee system — full e-commerce platform | Go, Nuxt.js |
-| [kms](https://github.com/knailk/kms) | Kindergarten Management System | Go |
-| [dasky-api](https://github.com/knailk/dasky-api) | Backend API service | Go |
-| [dasky-ui](https://github.com/knailk/dasky-ui) | Frontend app | TypeScript |
-| [kafgo](https://github.com/knailk/kafgo) | Kafka-based messaging | Go |
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=knailk&label=Profile+views&color=E07B54&style=flat" />
-</div>
+<p align="left">
+  <a href="mailto:tiendung3719@gmail.com">
+    <img src="https://img.shields.io/badge/Email-tiendung3719%40gmail.com-E07B54?style=for-the-badge&logo=gmail&logoColor=white" alt="Email tiendung3719@gmail.com" />
+  </a>
+</p>
